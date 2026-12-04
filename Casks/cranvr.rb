@@ -4,7 +4,7 @@ cask "cranvr" do
 
   url "https://github.com/samoylenkodmitry/cranvr/releases/download/v#{version}/cranvr-#{version}.dmg"
   name "cranvr"
-  desc "Stream Steam VR games and Mac displays from Apple Silicon to Meta Quest 3"
+  desc "Stream Steam VR games and desktop displays to Meta Quest 3"
   homepage "https://github.com/samoylenkodmitry/cranvr"
 
   livecheck do
@@ -13,7 +13,7 @@ cask "cranvr" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "cranvr.app"
 
