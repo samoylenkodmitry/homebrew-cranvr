@@ -1,6 +1,6 @@
 cask "cranvr" do
-  version "0.2.2"
-  sha256 "7d34cf341197bd78cd7c351cd1fc4c2147b2e9336fd84b5e52acfc274ea6ce0c"
+  version "0.2.3"
+  sha256 "bf6126e239d59d7e6ccf8aadd68743cc0c8ddb41c0e3e824531045ee18915194"
 
   url "https://github.com/samoylenkodmitry/cranvr/releases/download/v#{version}/cranvr-#{version}.dmg"
   name "cranvr"
